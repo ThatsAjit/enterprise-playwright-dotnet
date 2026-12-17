@@ -140,20 +140,20 @@ namespace OrangeHrmTests.Features
 #line 15
     await testRunner.ThenAsync("I am on the \"Dashboard\" page", ((string)(null)), ((global::Reqnroll.Table)(null)), "Then ");
 #line hidden
-                global::Reqnroll.Table table2 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table4 = new global::Reqnroll.Table(new string[] {
                             "Admin"});
-                table2.AddRow(new string[] {
+                table4.AddRow(new string[] {
                             "PIM"});
-                table2.AddRow(new string[] {
+                table4.AddRow(new string[] {
                             "Leave"});
-                table2.AddRow(new string[] {
+                table4.AddRow(new string[] {
                             "Time"});
-                table2.AddRow(new string[] {
+                table4.AddRow(new string[] {
                             "Recruitment"});
-                table2.AddRow(new string[] {
+                table4.AddRow(new string[] {
                             "Directory"});
 #line 16
-    await testRunner.AndAsync("the main menu includes:", ((string)(null)), table2, "And ");
+    await testRunner.AndAsync("the main menu includes:", ((string)(null)), table4, "And ");
 #line hidden
             }
             await this.ScenarioCleanupAsync();

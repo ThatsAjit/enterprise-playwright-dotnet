@@ -26,7 +26,7 @@ Notes on the app:
 - OrangeHRM inputs have no ids; filter inputs are located under their label text.
 - The demo can be slow, so timeouts are 30 seconds and list screens wait for the loading spinner to go.
 
-## Features and scenarios (12)
+## Features and scenarios (17)
 
 | Feature (tag) | Scenario |
 |---|---|
@@ -42,6 +42,11 @@ Notes on the app:
 | admin (`@admin`) | User management lists system users |
 | admin | The Admin account can be found by username |
 | admin | Searching for an unknown username finds nothing |
+| dashboard (`@dashboard`) | The dashboard shows the standard widgets |
+| dashboard | Quick Launch offers the leave and time shortcuts |
+| dashboard | The Leave List shortcut opens the leave list |
+| dashboard | The directory lists employees as cards |
+| dashboard | My Info opens the signed-in user's personal details |
 
 ## Running
 

@@ -25,6 +25,10 @@ public class ScenarioState
     public AddEmployeePage? AddEmployee { get => _addEmployee; set { _addEmployee = value; App = value; } }
     public PersonalDetailsPage? PersonalDetails { get => _personalDetails; set { _personalDetails = value; App = value; } }
     public UsersPage? Users { get => _users; set { _users = value; App = value; } }
+    private DirectoryPage? _directory;
+    private LeaveListPage? _leaveList;
+    public DirectoryPage? Directory { get => _directory; set { _directory = value; App = value; } }
+    public LeaveListPage? LeaveList { get => _leaveList; set { _leaveList = value; App = value; } }
 
     /// <summary>The employee created in this scenario, if any.</summary>
     public string? NewEmployeeId { get; set; }
@@ -40,6 +44,8 @@ public class ScenarioState
     public AddEmployeePage RequireAddEmployee() => AddEmployee ?? throw new InvalidOperationException("The add employee form is not open.");
     public PersonalDetailsPage RequirePersonalDetails() => PersonalDetails ?? throw new InvalidOperationException("No personal details page is open.");
     public UsersPage RequireUsers() => Users ?? throw new InvalidOperationException("The system users list is not open.");
+    public DirectoryPage RequireDirectory() => Directory ?? throw new InvalidOperationException("The directory is not open.");
+    public LeaveListPage RequireLeaveList() => LeaveList ?? throw new InvalidOperationException("The leave list is not open.");
     public string RequireNewEmployeeId() => NewEmployeeId ?? throw new InvalidOperationException("No employee has been added in this scenario.");
 
     /// <summary>Single-column table: Reqnroll treats the first row as a header, so include it.</summary>

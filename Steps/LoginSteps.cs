@@ -51,6 +51,15 @@ public sealed class LoginSteps
             case "Admin":
                 _state.Users = await new UsersPage(_state.Page).WaitForLoadAsync();
                 break;
+            case "Directory":
+                _state.Directory = await new DirectoryPage(_state.Page).WaitForLoadAsync();
+                break;
+            case "My Info":
+                _state.PersonalDetails = await new PersonalDetailsPage(_state.Page).WaitForLoadAsync();
+                break;
+            case "Dashboard":
+                _state.App = await new DashboardPage(_state.Page).WaitForLoadAsync();
+                break;
             default:
                 throw new ArgumentException($"No page object for module {module}");
         }
